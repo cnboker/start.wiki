@@ -1,5 +1,5 @@
 
-- [sql](/sql)
+- [sql](sql)
 - github
 - asp.net mvc
 - mobile
